@@ -1,0 +1,90 @@
+/* 日剧精选推荐 - 日式简约/清新淡雅 */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+    --primary: #e11d48;
+    --secondary: #be123c;
+    --bg: #fefce8;
+    --card-bg: #ffffff;
+    --text: #1c1917;
+    --text-light: #57534e;
+    --border: #fef3c7;
+    --accent: #fbbf24;
+}
+
+body {
+    font-family: "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif;
+    background: linear-gradient(180deg, #fefce8 0%, #fff7ed 100%);
+    color: var(--text);
+    line-height: 1.9;
+    min-height: 100vh;
+}
+
+.container { max-width: 1000px; margin: 0 auto; padding: 20px; }
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #fff7ed 0%, #fef3c7 100%);
+    border-bottom: 3px solid var(--primary);
+    color: var(--text);
+    padding: 50px 20px;
+    text-align: center;
+}
+header h1 { font-size: 2.2rem; margin-bottom: 12px; color: var(--primary); font-weight: 500; }
+header p { font-size: 1rem; color: var(--text-light); }
+
+/* Navigation */
+nav { background: var(--card-bg); border-bottom: 1px solid var(--border); padding: 15px 0; }
+nav ul { list-style: none; display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; }
+nav a { color: var(--text-light); text-decoration: none; font-size: 0.95rem; transition: color 0.3s; padding-bottom: 5px; }
+nav a:hover { color: var(--primary); border-bottom: 2px solid var(--primary); }
+
+/* Cards */
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 25px; margin: 35px 0; }
+.card {
+    background: var(--card-bg);
+    border-radius: 8px;
+    padding: 25px;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+    border-left: 4px solid var(--primary);
+    transition: transform 0.3s;
+}
+.card:hover { transform: translateX(5px); }
+.card h3 { color: var(--primary); margin-bottom: 12px; font-size: 1.2rem; font-weight: 500; }
+.card p { color: var(--text-light); margin-bottom: 12px; font-size: 0.95rem; }
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background: var(--primary);
+    color: white;
+    padding: 10px 25px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: background 0.3s;
+}
+.btn:hover { background: var(--secondary); }
+
+/* Table */
+table { width: 100%; border-collapse: collapse; margin: 25px 0; background: var(--card-bg); border-radius: 8px; overflow: hidden; }
+th, td { padding: 15px; text-align: left; border-bottom: 1px solid var(--border); }
+th { background: var(--primary); color: white; font-weight: 500; }
+tr:hover { background: #fffbeb; }
+td a { color: var(--primary); text-decoration: none; }
+
+/* Footer */
+footer {
+    background: var(--card-bg);
+    border-top: 3px solid var(--primary);
+    color: var(--text-light);
+    text-align: center;
+    padding: 35px 20px;
+    margin-top: 50px;
+}
+footer a { color: var(--primary); text-decoration: none; }
+
+@media (max-width: 768px) {
+    header h1 { font-size: 1.8rem; }
+}
+
